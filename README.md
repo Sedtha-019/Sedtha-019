@@ -9,7 +9,7 @@
 **AI Engineer | LLM & RAG Engineer | Machine Learning Engineer**
 AI Engineer · Data Science Engineering at the **Institute of Technology of Cambodia**
 
-🌐 **Portfolio:** [sedtha-019.github.io/sedtha-portfolio](https://sedtha-019.github.io/sedtha-portfolio/)
+🌐 **Portfolio:** [sedtha-019.github.io/sedtha-portfolio](https://www.sedtha.com/)
 
 ---
 
